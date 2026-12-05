@@ -170,7 +170,7 @@ function Tiempos() {
     ControlDeBotones.disabled = true;
     setTimeout(() => {
         ControlDeBotones.disabled = false;
-    }, 0);
+    }, 5000);
 }
 
 function BotonPausaMusica() {
